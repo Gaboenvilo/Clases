@@ -1,0 +1,5 @@
+Función str.format():
+La función str.format() ofrece más flexibilidad
+y control sobre el formateo de cadenas.
+Permite usar {} como marcadores de posición y
+especificar opciones de formato dentro de las llaves.
